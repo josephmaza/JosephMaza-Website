@@ -27,3 +27,5 @@ Use the project root as the static output directory. No framework preset, build 
 - Phone links currently use `858.744.8666` / `+18587448666`.
 - Replace or add real photos when available.
 - Confirm `https://josephmaza.com/privacy/` is the Privacy Policy URL used for App Store listings.
+- Use `https://josephmaza.com/the-card-scanner/support/` as The Card Scanner's App Store Support URL.
+- Use `https://josephmaza.com/the-card-scanner/privacy/` as The Card Scanner's App Store Privacy Policy URL.

@@ -553,6 +553,89 @@ p {
   padding-left: 20px;
 }
 
+.privacy-content section,
+.support-card {
+  scroll-margin-top: 96px;
+}
+
+.privacy-content .button-row {
+  margin-top: 18px;
+}
+
+.inline-link {
+  color: var(--accent);
+  font-weight: 800;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.compact-actions {
+  margin-top: 28px;
+}
+
+.support-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.support-card {
+  padding: 26px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+  box-shadow: 0 12px 28px rgba(35, 35, 35, 0.05);
+}
+
+.support-card h2 {
+  margin-bottom: 14px;
+  font-size: clamp(1.45rem, 2vw, 1.9rem);
+}
+
+.support-card p,
+.support-card li {
+  color: var(--muted);
+}
+
+.support-card p + p {
+  margin-top: 14px;
+}
+
+.support-card ol,
+.support-card ul {
+  margin: 0 0 16px;
+  padding-left: 22px;
+}
+
+.support-card li + li {
+  margin-top: 8px;
+}
+
+.details-list {
+  display: grid;
+  gap: 12px;
+  margin: 18px 0 0;
+}
+
+.details-list div {
+  display: grid;
+  grid-template-columns: 92px 1fr;
+  gap: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+.details-list dt {
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.details-list dd {
+  margin: 0;
+  font-weight: 800;
+}
+
 .site-footer {
   padding: 38px 0;
   border-top: 1px solid var(--line);
@@ -620,7 +703,8 @@ p {
   .proof-grid,
   .project-grid,
   .contact-grid,
-  .media-grid {
+  .media-grid,
+  .support-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
@@ -659,6 +743,7 @@ p {
   .project-grid,
   .contact-grid,
   .media-grid,
+  .support-grid,
   .stat-grid {
     grid-template-columns: 1fr;
   }
