@@ -218,6 +218,18 @@ p + p { margin-top: 1rem; }
 .tag { color: var(--accent); font-size: .875rem; font-weight: 800; }
 .service-note { margin-top: 24px; color: var(--muted); font-size: .91rem; }
 
+.testimonials { background: var(--accent-soft); }
+.testimonial { margin: 0; gap: 20px; }
+.testimonial blockquote {
+  margin: 0;
+  font-size: clamp(1.05rem, 1.65vw, 1.22rem);
+  font-weight: 700;
+  line-height: 1.55;
+}
+.testimonial figcaption { display: grid; gap: 4px; margin-top: auto; }
+.testimonial figcaption a { font-size: .9rem; }
+.testimonials-all { display: inline-block; margin-top: 24px; }
+
 .sales-proof {
   padding: clamp(20px, 3vw, 34px);
   border: 1px solid var(--line);
