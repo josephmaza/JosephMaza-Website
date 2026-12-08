@@ -218,6 +218,27 @@ p + p { margin-top: 1rem; }
 .tag { color: var(--accent); font-size: .875rem; font-weight: 800; }
 .service-note { margin-top: 24px; color: var(--muted); font-size: .91rem; }
 
+.sales-proof {
+  padding: clamp(20px, 3vw, 34px);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--paper);
+}
+.sales-proof dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 145px), 1fr));
+  gap: 18px;
+  margin: 0;
+}
+.sales-proof dl > div {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 6px;
+}
+.sales-proof dt { color: var(--muted); font-size: .875rem; font-weight: 800; }
+.sales-proof dd { margin: 0; font-size: clamp(2.25rem, 5vw, 3.7rem); font-weight: 800; letter-spacing: -.06em; line-height: 1.05; }
+.sales-proof p { margin-top: 20px; padding-top: 15px; border-top: 1px solid var(--line); color: var(--muted); font-size: .875rem; }
+
 .cta-band {
   display: flex;
   justify-content: space-between;
